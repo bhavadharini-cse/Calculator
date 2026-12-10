@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Calculator</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+
+  <header>
+    <h1>Smart Calculator</h1>
+    <button id="theme" type="button" aria-label="Switch light or dark theme">Theme</button>
+  </header>
+
+  <!-- Display screen -->
+  <section id="screen">
+    <p id="expr">Ready</p>
+    <p id="result" role="status">0</p>
+    <p id="tag"></p>
+  </section>
+
+  <!-- Inputs -->
+  <div id="inputs">
+    <label>First number <input id="a" type="number" step="any" placeholder="0"></label>
+    <button id="swap" type="button" aria-label="Swap the two numbers" title="Swap">&#8646;</button>
+    <label>Second number <input id="b" type="number" step="any" placeholder="0"></label>
+  </div>
+
+  <!-- Four operations -->
+  <div id="operations">
+    <button data-op="+"><span>+</span>Add</button>
+    <button data-op="-"><span>&minus;</span>Subtract</button>
+    <button data-op="*"><span>&times;</span>Multiply</button>
+    <button data-op="/"><span>&divide;</span>Divide</button>
+  </div>
+
+  <!-- Extra tools -->
+  <div id="tools">
+    <button id="ans" type="button">Use Ans</button>
+    <button id="copy" type="button">Copy</button>
+    <button id="clear" type="button">Clear</button>
+  </div>
+  <p id="hint">Tip: press <b>Enter</b> to repeat the last operation, <b>Esc</b> to clear.</p>
+
+  <!-- History -->
+  <section id="history">
+    <div class="row">
+      <h2>History</h2>
+      <button id="clearHistory" type="button">Clear history</button>
+    </div>
+    <ol id="historyList"></ol>
+    <p id="historyEmpty">No calculations yet.</p>
+  </section>
+
+</main>
+</body>
+</html>
